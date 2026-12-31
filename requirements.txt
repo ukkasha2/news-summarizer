@@ -1,0 +1,5 @@
+Flask>=3.0
+requests>=2.32
+transformers>=4.40
+torch
+pyngrok>=7.0
